@@ -1,6 +1,6 @@
 # Oura MCP for ChatGPT and Claude
 
-Ask ChatGPT or Claude about your sleep, heart rate and workouts using data from your Oura Ring. Deploy the read-only MCP server once in your Cloudflare account, then connect it to either assistant using your own Oura login.
+Ask ChatGPT or Claude about your sleep, heart rate and workouts using data from your Oura Ring. Deploy the read-only MCP server once in your Cloudflare account, then connect it to either assistant using your own Oura login. `let's see if it works for gemini`
 
 [Quick start](#quick-start) · [Example questions](#example-questions) · [Tools](#tools) · [Troubleshooting](#troubleshooting) · [Project website](https://oura-ring-mcp.orderlyorbit4.chatgpt.site/)
 
